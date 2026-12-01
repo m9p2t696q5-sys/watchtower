@@ -221,6 +221,7 @@
     "2026-11-29-morning": true,
     "2026-11-30-evening": true,
     "2026-11-30-weekly": true,
-    "2026-11-30-morning": true
+    "2026-11-30-morning": true,
+    "2026-12-01-evening": true
   }
 }
