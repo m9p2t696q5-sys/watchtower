@@ -47,6 +47,9 @@ jobs:
           DISPATCH_SLOT: ${{ inputs.slot }}
         run: python watchtower/main.py
 
+      - name: Build RSS feed
+        run: python watchtower/feed.py
+
       # 微信推送已按用户要求停用（2026-08-19）。
       # 需要恢复时取消下面注释，并确认 4 个 WECHAT_* Secrets 已配置：
       # - name: Push to WeChat
@@ -68,7 +71,7 @@ jobs:
         run: |
           git config user.name "watchtower-bot"
           git config user.email "watchtower-bot@users.noreply.github.com"
-          git add data reports
+          git add data reports feed.xml
           if git diff --cached --quiet; then
             echo "no changes"
           else
