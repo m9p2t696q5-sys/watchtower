@@ -25,6 +25,20 @@
 
 历史报告全部留在 git 历史里，跑得越久越值钱：半年后你有一份带上下文的机会档案。
 
+## RSS 订阅（任意 RSS 阅读器）
+
+仓库根目录的 `feed.xml` 是标准 RSS 2.0 源，包含最新 60 条早报 / 晚报 / 周报（正文为 AI 报告全文 HTML，点击标题跳 GitHub 原报告）。每次生成报告后由 workflow 自动重建并提交。
+
+**订阅地址**（任选其一，粘进 RSS 阅读器如 Folo / Feedly / Inoreader / NetNewsWire 即可）：
+
+| 地址 | 特点 |
+| --- | --- |
+| `https://m9p2t696q5-sys.github.io/watchtower/feed.xml` | **推荐**。GitHub Pages 托管，真实 XML 类型、提交后约 1 分钟更新；国内需稳定访问 GitHub |
+| `https://raw.githubusercontent.com/m9p2t696q5-sys/watchtower/main/feed.xml` | 实时，但 content-type 是纯文本，部分阅读器不认 |
+| `https://cdn.jsdelivr.net/gh/m9p2t696q5-sys/watchtower@main/feed.xml` | 国内 CDN 可直连，但缓存约 12 小时，更新有延迟 |
+
+本地手动重建：`python watchtower/feed.py`（`--limit N` 改条数）。
+
 ## 成本
 
 - GitHub Actions：公开仓库**完全免费**
