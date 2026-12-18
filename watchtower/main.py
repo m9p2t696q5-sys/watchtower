@@ -83,7 +83,8 @@ def run(date_str, use_llm=True, slot="morning"):
     # 背景浅读 + 英文标题翻译（可选增强，失败静默降级，不影响主流程）
     if entries_by_source:
         enrich_background(entries_by_source)
-        translate_english(entries_by_source)
+        if use_llm:
+            translate_english(entries_by_source)
 
     # 原始数据存档（git 可追溯）
     (REPO_ROOT / "data").mkdir(exist_ok=True)
@@ -97,7 +98,7 @@ def run(date_str, use_llm=True, slot="morning"):
     # LLM 摘要（有内容且允许时）
     summary_md = None
     if use_llm and entries_by_source:
-        print("[info] 调用 DeepSeek 生成报告 ...")
+        print("[info] Calling configured LLM ...")
         summary_md = summarize.summarize(entries_by_source, date_str)
 
     # 渲染日报

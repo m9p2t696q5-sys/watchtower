@@ -2,14 +2,8 @@ name: Watchtower Daily
 
 on:
   schedule:
-    # 早报：UTC 00:30 = 北京时间 08:30
-    - cron: '30 0 * * *'
-    # 早报兜底：UTC 02:00 = 北京时间 10:00（GitHub 定时任务高峰期可能延迟）
-    - cron: '0 2 * * *'
-    # 晚报：UTC 12:00 = 北京时间 20:00
-    - cron: '0 12 * * *'
-    # 晚报兜底：UTC 14:30 = 北京时间 22:30
-    - cron: '30 14 * * *'
+    # Frequent dispatch opportunities; actual Beijing delivery windows checked in Python.
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
     inputs:
       slot:
@@ -40,32 +34,13 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run watchtower
+      - name: Run scheduled delivery
         env:
-          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-          SCHEDULE_EXPR: ${{ github.event.schedule }}
-          DISPATCH_SLOT: ${{ inputs.slot }}
-        run: python watchtower/main.py
-
-      - name: Build RSS feed
-        run: python watchtower/feed.py
-
-      # 微信推送已按用户要求停用（2026-08-19）。
-      # 需要恢复时取消下面注释，并确认 4 个 WECHAT_* Secrets 已配置：
-      # - name: Push to WeChat
-      #   env:
-      #     WECHAT_APPID: ${{ secrets.WECHAT_APPID }}
-      #     WECHAT_APPSECRET: ${{ secrets.WECHAT_APPSECRET }}
-      #     WECHAT_OPENID: ${{ secrets.WECHAT_OPENID }}
-      #     WECHAT_TEMPLATE_ID: ${{ secrets.WECHAT_TEMPLATE_ID }}
-      #   run: python watchtower/wechat_push.py || echo "wechat push failed (non-fatal)"
-
-      - name: Push to Bark (iOS)
-        env:
+          WATCHTOWER_API_KEY: ${{ secrets.WATCHTOWER_API_KEY }}
           BARK_DEVICE_KEY: ${{ secrets.BARK_DEVICE_KEY }}
-          SCHEDULE_EXPR: ${{ github.event.schedule }}
+          MANUAL_RUN: ${{ github.event_name == 'workflow_dispatch' }}
           DISPATCH_SLOT: ${{ inputs.slot }}
-        run: python watchtower/bark_push.py || echo "bark push failed (non-fatal)"
+        run: python -m watchtower.scheduled
 
       - name: Commit report
         run: |

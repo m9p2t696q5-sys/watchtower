@@ -7,10 +7,8 @@
 import os
 import re
 
-import requests
+from watchtower.llm import generate
 
-API_URL = "https://api.deepseek.com/chat/completions"
-MODEL = "deepseek-chat"
 
 SYSTEM_PROMPT = """你是一位「社会观察员 × 商业情报分析师」，服务于一位希望持续观察社会热点、理解现象背后机制、并从中发现机会的个人。
 
@@ -71,73 +69,31 @@ def _build_user_prompt(entries_by_source, date_str):
 
 def summarize(entries_by_source, date_str, api_key=None):
     """调用 DeepSeek 生成中文报告；失败返回 None。"""
-    key = api_key or os.environ.get("DEEPSEEK_API_KEY")
-    if not key:
-        return None
-    user_prompt = _build_user_prompt(entries_by_source, date_str)
     try:
-        r = requests.post(
-            API_URL,
-            headers={
-                "Authorization": f"Bearer {key}",
-                "Content-Type": "application/json",
-            },
-            json={
-                "model": MODEL,
-                "messages": [
-                    {"role": "system", "content": SYSTEM_PROMPT},
-                    {"role": "user", "content": user_prompt},
-                ],
-                "temperature": 0.3,
-                "max_tokens": 2600,
-            },
-            timeout=180,
-        )
-        r.raise_for_status()
-        return r.json()["choices"][0]["message"]["content"].strip()
-    except Exception as e:  # noqa: BLE001
-        print(f"[warn] LLM 摘要失败，降级为纯榜单报告: {type(e).__name__}: {e}")
+        return generate(SYSTEM_PROMPT, _build_user_prompt(entries_by_source, date_str),
+                        max_tokens=2600, api_key=api_key)
+    except Exception as e:
+        print(f"[warn] LLM summary unavailable: {type(e).__name__}")
         return None
 
 
 def translate_titles(titles, api_key=None):
     """批量翻译英文标题，返回 {原文: 中文} 映射；失败返回空字典。"""
-    key = api_key or os.environ.get("DEEPSEEK_API_KEY")
-    if not key or not titles:
+    if not titles:
         return {}
     lines = "\n".join(f"{i}: {t}" for i, t in enumerate(titles))
     try:
-        r = requests.post(
-            API_URL,
-            headers={
-                "Authorization": f"Bearer {key}",
-                "Content-Type": "application/json",
-            },
-            json={
-                "model": MODEL,
-                "messages": [
-                    {
-                        "role": "system",
-                        "content": "你是译者。把下面每行「编号: 英文标题」翻译成简洁通顺的中文，"
-                        "输出格式严格为「编号: 中文」，每行一条，只输出翻译结果，不要解释。",
-                    },
-                    {"role": "user", "content": lines},
-                ],
-                "temperature": 0,
-                "max_tokens": 30 * len(titles) + 100,
-            },
-            timeout=60,
-        )
-        r.raise_for_status()
-        content = r.json()["choices"][0]["message"]["content"]
+        content = generate(
+            "Translate each numbered title to Chinese. Keep proper names. Output only index: translation, one per line.",
+            lines, max_tokens=max(512, 60 * len(titles)), timeout=90, api_key=api_key)
+        if not content:
+            return {}
         result = {}
         for line in content.splitlines():
             m = re.match(r"\s*(\d+)\s*[:：]\s*(.+)", line)
-            if m:
-                idx = int(m.group(1))
-                if 0 <= idx < len(titles):
-                    result[titles[idx]] = m.group(2).strip()
+            if m and 0 <= int(m.group(1)) < len(titles):
+                result[titles[int(m.group(1))]] = m.group(2).strip()
         return result
-    except Exception as e:  # noqa: BLE001
-        print(f"[warn] 标题翻译失败（保留原文）: {type(e).__name__}")
+    except Exception as e:
+        print(f"[warn] Translation unavailable: {type(e).__name__}")
         return {}

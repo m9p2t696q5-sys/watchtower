@@ -205,6 +205,11 @@ def main():
 
     load_env()
     sunday = parse_date(args.date)
+    if os.environ.get('GITHUB_EVENT_NAME') == 'schedule':
+        sunday -= timedelta(days=(sunday.weekday() + 1) % 7)
+    if not args.no_push and already_pushed(f'{sunday}-weekly'):
+        print('[weekly] already delivered; skip before LLM')
+        return
     dates = this_week_dates(sunday)
     print(f"[weekly] 汇总 {dates[0]} ~ {sunday} 共 {len(dates)} 天")
 
@@ -228,37 +233,15 @@ def main():
 
 def _llm_weekly(dates):
     """通用 LLM 周报调用（复用 summarize 的请求逻辑）。"""
-    key = os.environ.get("DEEPSEEK_API_KEY")
-    if not key:
-        print("[weekly] 未配置 DEEPSEEK_API_KEY，跳过 LLM 周报")
-        return None
+    from watchtower.llm import generate
     llm_input = build_llm_input(dates)
     if not llm_input:
-        print("[weekly] 本周无报告数据，仅输出简讯")
         return None
     prompt = WEEKLY_PROMPT.format(start=dates[0], end=dates[-1])
     try:
-        r = requests.post(
-            summarize.API_URL,
-            headers={
-                "Authorization": f"Bearer {key}",
-                "Content-Type": "application/json",
-            },
-            json={
-                "model": summarize.MODEL,
-                "messages": [
-                    {"role": "system", "content": prompt},
-                    {"role": "user", "content": llm_input},
-                ],
-                "temperature": 0.3,
-                "max_tokens": 2600,
-            },
-            timeout=180,
-        )
-        r.raise_for_status()
-        return r.json()["choices"][0]["message"]["content"].strip()
-    except Exception as e:  # noqa: BLE001
-        print(f"[weekly] LLM 周报失败，降级为简讯版: {type(e).__name__}: {e}")
+        return generate(prompt, llm_input, max_tokens=3000)
+    except Exception as e:
+        print(f"[weekly] LLM unavailable: {type(e).__name__}")
         return None
 
 
