@@ -1,0 +1,1176 @@
+{
+  "date": "2026-12-27",
+  "slot": "morning",
+  "results": [
+    {
+      "source": {
+        "id": "zhihu",
+        "name": "知乎热榜",
+        "category": "中文舆论风向",
+        "fetcher": "fetch_zhihu",
+        "limit": 20,
+        "note": "公开接口，稳定"
+      },
+      "result": {
+        "ok": true,
+        "items": [
+          {
+            "title": "13岁少年遭6名同龄人殴打，警方称视频灭失，两个月后却在同学群传播，派出所是否存在失职？应担哪些责任？",
+            "url": "https://www.zhihu.com/question/2120212078267065143",
+            "heat": "268 万热度",
+            "extra": "近日，山东淄博的刘先生向华商报大风新闻记者反映，他13岁的儿子小刘遭到多名同龄男生殴打。刘先生回忆，2月9日下午5点多，小刘出门骑车散心，去了张店区儿童公园。“他出去大概半个小时后，突然给我打来电话，说他遭到了殴打。 到达儿童公园后，刘先生",
+            "desc": ""
+          },
+          {
+            "title": "罗素兄弟回应《复联5》负面评价，称影片面向儿童观众，超级英雄电影究竟应该拍给谁看？",
+            "url": "https://www.zhihu.com/question/2119823562454463607",
+            "heat": "155 万热度",
+            "extra": "在回应《复仇者联盟5》（《Avengers: Doomsday》）受到的负面评价时，乔·罗素说：“I think people forget sometimes that these are kids' movies. I'm glad a",
+            "desc": ""
+          },
+          {
+            "title": "黑豹演员莱蒂希娅·赖特称卧推 130 公斤遭网友质疑，该成绩达成难度有多大？",
+            "url": "https://www.zhihu.com/question/2118048594477462484",
+            "heat": "115 万热度",
+            "extra": "近日，在《复仇者联盟5》中饰演瓦坎达公主苏睿的女演员莱蒂希娅·赖特（Letitia Wright），因在采访中透露自己的卧推成绩，引发社交媒体和健身圈热议。 采访中，赖特先是表示自己能够卧推230磅（约104公斤），第二次又提到了130公斤"
+          },
+          {
+            "title": "如何理解《证券时报》头版「国家队稳市如何加力才能事半功倍」中「稳市、砸钱、托底与市场关系」的表述？",
+            "url": "https://www.zhihu.com/question/2119537351512871234",
+            "heat": "113 万热度",
+            "extra": "证券时报头版：“国家队”稳市如何加力才能事半功倍？"
+          },
+          {
+            "title": "如何看待山东大学李嘉旻、刘建亚的论文《素数变量方程与物理学中的宇称不守恒》？",
+            "url": "https://www.zhihu.com/question/2119906901316072178",
+            "heat": "102 万热度",
+            "extra": "摘要: 素数看似随机地散落在数轴上，Riemann 却从一组关于临界线对称的零点中读出了它们的分布。素数之间的关系越复杂，我们就越需要去寻找更大的对称性吗？不，这一次，我们要寻找的恰恰是对称性背后的不对称性。巧合的是，自然界中最深刻的不对称"
+          },
+          {
+            "title": "《后会友期》大结局白小纯青稚最终和好，怎样看待他们的友情？",
+            "url": "https://www.zhihu.com/question/2119774616747107570",
+            "heat": "101 万热度",
+            "extra": ""
+          },
+          {
+            "title": "怎么看Claude Code作者称半年没读代码，认为最好的工程师是问对问题的人，逐步淘汰传统编程面试？",
+            "url": "https://www.zhihu.com/question/2119755302362992793",
+            "heat": "100 万热度",
+            "extra": "12 月 20 日，Claude Code 作者 Boris Cherny 和 Anthropic 平台工程负责人 Katelyn Lesse 在接受 Lex Fridman 采访时，透露了几个非常有意思的信息：Boris 已经大约半年没有"
+          },
+          {
+            "title": "马斯克明年计划采购2500亿美元的英伟达芯片，全世界买英伟达都要排队，凭什么他可以大量采购？",
+            "url": "https://www.zhihu.com/question/2119369770411757974",
+            "heat": "95 万热度",
+            "extra": "据纽约时报报道，有知情人士透露，马斯克明年将计划购买2500亿美元的英伟达芯片，这占到英伟达明年预计销售额的三分之一，而且为了方便马斯克插队，老黄说“谁先建好数据中心就先给谁”，这妥妥的给马斯克量身定制的规则，哥俩这么好的吗？"
+          },
+          {
+            "title": "如何评价DeepSeek在DeepSWE所得80分中有50分为假阳性，修正后得分不足GPT一半？",
+            "url": "https://www.zhihu.com/question/2119826990555517875",
+            "heat": "88 万热度",
+            "extra": "Fidian 对 DeepSWE 1.1 的评测结果进行独立验证，发现 DeepSeek V4.1 Flash (1214) 的官方通过率为 79.6%，但经 Oracle 验证后仅为 34.5%。官方判定通过的 89 个补丁中，有 60 "
+          },
+          {
+            "title": "怎样看待《人类简史》作者预言AI两种结局，数万亿美元泡沫彻底破裂或超级智能降临人类彻底‌失去控制权？",
+            "url": "https://www.zhihu.com/question/2119983621339665916",
+            "heat": "82 万热度",
+            "extra": "席卷全球的巨作『人类简史』作者尤瓦尔·赫拉利的访谈。供参考他的若干观点： 硅谷巨头们宣称要造出神并让神给人类当奴隶的想法非常疯狂，因为历史上从未出现过低智力物种能拴住高智力物种替自己干活的先例。。。 不能再拿蒸汽机、汽车或电力来自慰。。。A"
+          },
+          {
+            "title": "目前你看过最夯的红果短剧是哪一部？",
+            "url": "https://www.zhihu.com/question/2102129179626050061",
+            "heat": "75 万热度",
+            "extra": ""
+          },
+          {
+            "title": "追光新片《林冲：风雪山神庙》带给你的感受如何？值得期待吗？",
+            "url": "https://www.zhihu.com/question/2120196455315005775",
+            "heat": "56 万热度",
+            "extra": "北宋末年，贪腐横行、小人当道。八十万禁军教头林冲遭连环陷害，蒙冤发配沧州。他一忍再忍只求安稳，却换来无耻小人一狠再狠赶尽杀绝。老实人被逼至绝境，忍无可忍，便不必再忍！风雪之中，他提枪而起，新仇旧账，一并清算！"
+          },
+          {
+            "title": "麦当劳中国回应河南餐厅暂停营业，将终止迈乐加公司特许经营权，发生了什么？河南麦当劳何时才能恢复正常？",
+            "url": "https://www.zhihu.com/question/2120075837743685781",
+            "heat": "54 万热度",
+            "extra": "近日，有消费者反映河南市场的麦当劳餐厅暂停营业。对此，麦当劳中国对界面新闻表示，根据特许经营协议，麦当劳中国已启动终止河南迈乐加餐厅食品有限公司（以下简称“迈乐加”）特许经营权的程序。 “在相关部门的指导下，麦当劳中国正与迈乐加商讨通过资产"
+          },
+          {
+            "title": "《柳叶刀》研究称奥司他韦对危重流感患者或增加死亡风险，普通患者还能吃吗？日常该如何安全使用奥司他韦？",
+            "url": "https://www.zhihu.com/question/2118334010631909682",
+            "heat": "54 万热度",
+            "extra": "近日，发表于权威期刊《柳叶刀》的一项临床试验显示，常用抗流感药物奥司他韦有可能增加危重症流感患者的死亡风险，这一说法引发了社会的广泛关注。 本次研究共纳入了来自18个国家、139家医院的442名经实验室确诊的危重症流感患者。随访90天的数据"
+          },
+          {
+            "title": "怎样看待原点星辉发布开源新引擎，引入MITNC协议，成中国首家拒绝向Anthropic授权的AI公司？",
+            "url": "https://www.zhihu.com/question/2120161975770675166",
+            "heat": "54 万热度",
+            "extra": "12月24日，记者获悉，中国 AI 公司原点星辉（StartLux）正式发布并开源了决策模型专用推理引擎 StartLux-Prism 的最新版本。 值得注意的是，该引擎首次引入了“MITNC”协议，原点星辉成了国内首个官方表态反对Anth"
+          },
+          {
+            "title": "汽车强制性新国标发布，明确转向灯、喇叭、挡位、刮水器等必须保留实体操纵件，该标准会带来哪些产业链变化？",
+            "url": "https://www.zhihu.com/question/2119119006464581824",
+            "heat": "53 万热度",
+            "extra": "12月23日，记者了解到，市场监管总局批准发布《汽车操纵件、指示器及信号装置的标志》强制性国家标准，将自2027年7月1日起正式实施。 该标准由工业和信息化部归口，适用于M、N类汽车，规范车辆操纵件、指示器和信号装置标志的样式、位置及颜色要"
+          },
+          {
+            "title": "HBO 剧版《哈利·波特》前两集获媒体好评，你觉得它值得老粉期待吗？",
+            "url": "https://www.zhihu.com/question/2118516242973836951",
+            "heat": "53 万热度",
+            "extra": "编辑观点：经典作品翻拍最怕的不是不够还原，而是观众根本不觉得有重新拍摄的必要。HBO剧版《哈利·波特》目前收获了不错的开局评价，但想真正赢得老粉的认可，光靠还原原著显然还不够。 据GamesRadar报道，HBO剧版《哈利·波特》前两集已提"
+          },
+          {
+            "title": "《后会友期》大结局马天宇张萌没和好，如何看待他们的选择？",
+            "url": "https://www.zhihu.com/question/2119774451172762511",
+            "heat": "53 万热度",
+            "extra": ""
+          },
+          {
+            "title": "美军军舰被拍到出现在古巴近海，距离海滩约12公里，释放了什么信号？美古发生军事冲突的可能性有多大？",
+            "url": "https://www.zhihu.com/question/2120283015544955853",
+            "heat": "53 万热度",
+            "extra": "在美方威胁对古巴采取军事行动之际，多家外媒25日报道称，有目击者24日拍摄到一艘美军军舰出现在古巴近海海域。 路透社报道说，一名游轮乘客24日在古巴附近海域拍摄到美国海军军舰照片和视频，并发布在社交媒体上。画面显示，一艘军舰正在距离拍摄者不"
+          },
+          {
+            "title": "湖南22岁乡镇女教师烧炭中毒身亡，家属质疑遭职场排挤，校方称不存在排挤和加重工作压力，具体是怎么回事？",
+            "url": "https://www.zhihu.com/question/2120116604478551242",
+            "heat": "53 万热度",
+            "extra": "近日，湖南娄底市民陈艳反映，22岁女儿小雨是当地某镇中心小学在编教师，5月6日被发现在厕所因一氧化碳中毒身亡，警方鉴定为“自行燃炭造成”。 民警曾提供一份“遗书”，告知小雨轻生原因和失恋有关。但家属获得一些聊天记录显示，小雨疑似遭遇职场排挤"
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "douyin",
+        "name": "抖音热搜",
+        "category": "短视频流量",
+        "fetcher": "fetch_douyin",
+        "limit": 20,
+        "note": "公开接口，稳定"
+      },
+      "result": {
+        "ok": true,
+        "items": [
+          {
+            "title": "王楚钦2:1击败向鹏",
+            "url": "https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A62%3A1%E5%87%BB%E8%B4%A5%E5%90%91%E9%B9%8F",
+            "heat": "热度 11358891",
+            "extra": "",
+            "desc": ""
+          },
+          {
+            "title": "2026玉林马拉松开跑",
+            "url": "https://www.douyin.com/search/2026%E7%8E%89%E6%9E%97%E9%A9%AC%E6%8B%89%E6%9D%BE%E5%BC%80%E8%B7%91",
+            "heat": "热度 11256831",
+            "extra": "",
+            "desc": ""
+          },
+          {
+            "title": "七部门出招给民企“撑腰”",
+            "url": "https://www.douyin.com/search/%E4%B8%83%E9%83%A8%E9%97%A8%E5%87%BA%E6%8B%9B%E7%BB%99%E6%B0%91%E4%BC%81%E2%80%9C%E6%92%91%E8%85%B0%E2%80%9D",
+            "heat": "热度 11176339",
+            "extra": ""
+          },
+          {
+            "title": "奶呼呼零食大赏",
+            "url": "https://www.douyin.com/search/%E5%A5%B6%E5%91%BC%E5%91%BC%E9%9B%B6%E9%A3%9F%E5%A4%A7%E8%B5%8F",
+            "heat": "热度 11141670",
+            "extra": ""
+          },
+          {
+            "title": "曼城2:1纽卡斯尔联",
+            "url": "https://www.douyin.com/search/%E6%9B%BC%E5%9F%8E2%3A1%E7%BA%BD%E5%8D%A1%E6%96%AF%E5%B0%94%E8%81%94",
+            "heat": "热度 10581640",
+            "extra": ""
+          },
+          {
+            "title": "浙BA宁海战胜台州",
+            "url": "https://www.douyin.com/search/%E6%B5%99BA%E5%AE%81%E6%B5%B7%E6%88%98%E8%83%9C%E5%8F%B0%E5%B7%9E",
+            "heat": "热度 10546186",
+            "extra": ""
+          },
+          {
+            "title": "伊朗警告美国勿发动攻击",
+            "url": "https://www.douyin.com/search/%E4%BC%8A%E6%9C%97%E8%AD%A6%E5%91%8A%E7%BE%8E%E5%9B%BD%E5%8B%BF%E5%8F%91%E5%8A%A8%E6%94%BB%E5%87%BB",
+            "heat": "热度 9432181",
+            "extra": ""
+          },
+          {
+            "title": "北京首钢128:104胜广东东阳光",
+            "url": "https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E9%A6%96%E9%92%A2128%3A104%E8%83%9C%E5%B9%BF%E4%B8%9C%E4%B8%9C%E9%98%B3%E5%85%89",
+            "heat": "热度 9431783",
+            "extra": ""
+          },
+          {
+            "title": "2026惠州马拉松正式开跑",
+            "url": "https://www.douyin.com/search/2026%E6%83%A0%E5%B7%9E%E9%A9%AC%E6%8B%89%E6%9D%BE%E6%AD%A3%E5%BC%8F%E5%BC%80%E8%B7%91",
+            "heat": "热度 9428245",
+            "extra": ""
+          },
+          {
+            "title": "王楚钦梁靖崑2:1胜温瑞博向鹏",
+            "url": "https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A6%E6%A2%81%E9%9D%96%E5%B4%912%3A1%E8%83%9C%E6%B8%A9%E7%91%9E%E5%8D%9A%E5%90%91%E9%B9%8F",
+            "heat": "热度 9396574",
+            "extra": ""
+          },
+          {
+            "title": "小个子韩系跨年穿搭预备备",
+            "url": "https://www.douyin.com/search/%E5%B0%8F%E4%B8%AA%E5%AD%90%E9%9F%A9%E7%B3%BB%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD%E9%A2%84%E5%A4%87%E5%A4%87",
+            "heat": "热度 9376190",
+            "extra": ""
+          },
+          {
+            "title": "陈伯王者全民狙击赛",
+            "url": "https://www.douyin.com/search/%E9%99%88%E4%BC%AF%E7%8E%8B%E8%80%85%E5%85%A8%E6%B0%91%E7%8B%99%E5%87%BB%E8%B5%9B",
+            "heat": "热度 9372816",
+            "extra": ""
+          },
+          {
+            "title": "有关草莓的四个真相",
+            "url": "https://www.douyin.com/search/%E6%9C%89%E5%85%B3%E8%8D%89%E8%8E%93%E7%9A%84%E5%9B%9B%E4%B8%AA%E7%9C%9F%E7%9B%B8",
+            "heat": "热度 9372502",
+            "extra": ""
+          },
+          {
+            "title": "火影阳之力鸣人技能初爆料",
+            "url": "https://www.douyin.com/search/%E7%81%AB%E5%BD%B1%E9%98%B3%E4%B9%8B%E5%8A%9B%E9%B8%A3%E4%BA%BA%E6%8A%80%E8%83%BD%E5%88%9D%E7%88%86%E6%96%99",
+            "heat": "热度 9363833",
+            "extra": ""
+          },
+          {
+            "title": "庆祝2026的每一个时刻",
+            "url": "https://www.douyin.com/search/%E5%BA%86%E7%A5%9D2026%E7%9A%84%E6%AF%8F%E4%B8%80%E4%B8%AA%E6%97%B6%E5%88%BB",
+            "heat": "热度 9330958",
+            "extra": ""
+          },
+          {
+            "title": "北京地铁22号线发车",
+            "url": "https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E5%9C%B0%E9%93%8122%E5%8F%B7%E7%BA%BF%E5%8F%91%E8%BD%A6",
+            "heat": "热度 9293581",
+            "extra": ""
+          },
+          {
+            "title": "掘金116:108战胜勇士",
+            "url": "https://www.douyin.com/search/%E6%8E%98%E9%87%91116%3A108%E6%88%98%E8%83%9C%E5%8B%87%E5%A3%AB",
+            "heat": "热度 9289223",
+            "extra": ""
+          },
+          {
+            "title": "渝超江津战胜两江",
+            "url": "https://www.douyin.com/search/%E6%B8%9D%E8%B6%85%E6%B1%9F%E6%B4%A5%E6%88%98%E8%83%9C%E4%B8%A4%E6%B1%9F",
+            "heat": "热度 9245969",
+            "extra": ""
+          },
+          {
+            "title": "北极圈断暖断水普京质问俄官员",
+            "url": "https://www.douyin.com/search/%E5%8C%97%E6%9E%81%E5%9C%88%E6%96%AD%E6%9A%96%E6%96%AD%E6%B0%B4%E6%99%AE%E4%BA%AC%E8%B4%A8%E9%97%AE%E4%BF%84%E5%AE%98%E5%91%98",
+            "heat": "热度 9232083",
+            "extra": ""
+          },
+          {
+            "title": "王嘉尔广州演唱会",
+            "url": "https://www.douyin.com/search/%E7%8E%8B%E5%98%89%E5%B0%94%E5%B9%BF%E5%B7%9E%E6%BC%94%E5%94%B1%E4%BC%9A",
+            "heat": "热度 9137630",
+            "extra": ""
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "bilibili_popular",
+        "name": "B站热门视频",
+        "category": "视频内容风向",
+        "fetcher": "fetch_bilibili_popular",
+        "limit": 15,
+        "note": "公开接口，稳定"
+      },
+      "result": {
+        "ok": true,
+        "items": [
+          {
+            "title": "【独家】《凡人修仙传之慕兰之战》第30集【总第206集】",
+            "url": "https://www.bilibili.com/video/BV1SDSGz8Emo",
+            "heat": "播放 5058433 / 赞 151808",
+            "extra": "每周六中午11:00，bilibili独家呈现",
+            "desc": ""
+          },
+          {
+            "title": "信奉章鱼的邪教组织，竟然227名教徒集体死亡......",
+            "url": "https://www.bilibili.com/video/BV1LfS3zKE5W",
+            "heat": "播放 1063035 / 赞 64141",
+            "extra": "游戏：No results found",
+            "desc": ""
+          },
+          {
+            "title": "不该让奶奶看b站的",
+            "url": "https://www.bilibili.com/video/BV1QiSLzqEJK",
+            "heat": "播放 1094713 / 赞 163856",
+            "extra": "小知识 原来的标题：他奶奶的b站"
+          },
+          {
+            "title": "你好，要合租吗？",
+            "url": "https://www.bilibili.com/video/BV1ypSYzgEww",
+            "heat": "播放 879517 / 赞 76197",
+            "extra": "新室友为什么不和猫住呀？"
+          },
+          {
+            "title": "3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】",
+            "url": "https://www.bilibili.com/video/BV1RiSMzWE3a",
+            "heat": "播放 1423211 / 赞 155889",
+            "extra": "本视频的剧本，内容划分，图片生成，视频生成，提示词编写，后期剪辑均为GPT6.3完成，结合目前最强的动画模型Kling4.5Preview许愿式产出视频内容，几乎零抽卡率，一抽即用，只花了短短3小时！两个结合简直是王炸，想了解具体工作流的可"
+          },
+          {
+            "title": "侠客行",
+            "url": "https://www.bilibili.com/video/BV1TZSYzjENX",
+            "heat": "播放 1344657 / 赞 165991",
+            "extra": "微操，挑战多人高难度打斗！\n晚安，托比蛛！！！在不同的世界里，我们做着相同的事情。\n能力越大责任越大＝侠者，国之大义也！\n下一期内容，欢迎各位少侠投稿哦！\n本剧情设定与现实无关，全程虚构，无不良引导"
+          },
+          {
+            "title": "春晚小品《美队与钢铁侠》-复联5篇",
+            "url": "https://www.bilibili.com/video/BV1cjSLzHE6F",
+            "heat": "播放 403600 / 赞 13390",
+            "extra": "-"
+          },
+          {
+            "title": "大夫，我有病。",
+            "url": "https://www.bilibili.com/video/BV1w7SMzBEk1",
+            "heat": "播放 1122882 / 赞 54476",
+            "extra": "腹愁者 连忙捂 不好看"
+          },
+          {
+            "title": "这节体育课，咱们上体育！！！",
+            "url": "https://www.bilibili.com/video/BV1vfSazdEsD",
+            "heat": "播放 1929326 / 赞 133343",
+            "extra": "每次体育课前我脑海中belike～"
+          },
+          {
+            "title": "【纪录片】守护解放西·传承季 第6集 看不见的背后",
+            "url": "https://www.bilibili.com/video/BV15zSYzbEEK",
+            "heat": "播放 2261635 / 赞 7730",
+            "extra": "三个案件：1.一女子被前男友现女友网络暴力两年报警处理；2、一男子多次非法入室被三个派出所接力抓捕；3.一男子酒店自杀被救后原来是虚荣心作祟"
+          },
+          {
+            "title": "【原神】最细！反主已被■■■！双子完整时间线梳理！顶级解析编剧最直白的伏笔！ 血亲/原神7.3/坎瑞亚/降临者/蒂莱尔/海洛塔帝/冰之女皇/博士/天空岛/天理",
+            "url": "https://www.bilibili.com/video/BV1biSVzfEDk",
+            "heat": "播放 269931 / 赞 26678",
+            "extra": "创作不易，求 点赞+投币+收藏+转发 ：）\n喜欢还望点个【关注】，谢谢啦！这对我很有帮助！\n\n视频素材：D老师！@DeSingular"
+          },
+          {
+            "title": "我到长春只办三件事，干饭！干饭！还是干饭！！",
+            "url": "https://www.bilibili.com/video/BV1gMSGzFEBP",
+            "heat": "播放 977671 / 赞 49758",
+            "extra": "我印象里的长春，是一个寒冷空旷的地方，并没有特别之处。可我在长春吃了3天，胖了5斤，才搞明白在这里吃饭，那简直就像是一曲恢宏的交响乐。\n涮肉，新鲜紧致，搭配全麻酱，如同克制的伴奏，那是行进与宿命的力量。\n冷面，酸甜爽口，搭配热口锅包肉，蘸入"
+          },
+          {
+            "title": "做题王，遇到不会做的题你会怎么办？",
+            "url": "https://www.bilibili.com/video/BV1HyS3z1Er6",
+            "heat": "播放 456670 / 赞 66797",
+            "extra": "灵感来源于hello world"
+          },
+          {
+            "title": "【终末地】管理员：“我平等地爱着所有人！！！”",
+            "url": "https://www.bilibili.com/video/BV1RgSTzpEp2",
+            "heat": "播放 1564851 / 赞 185366",
+            "extra": "将近一周每天只睡四小时，昏厥了喵\n喜欢的话投个币吧求求了喵"
+          },
+          {
+            "title": "赶海看看能抓到啥好东西",
+            "url": "https://www.bilibili.com/video/BV19uStzCEC2",
+            "heat": "播放 1695246 / 赞 54592",
+            "extra": "-"
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "bilibili_hot_search",
+        "name": "B站热搜",
+        "category": "视频内容风向",
+        "fetcher": "fetch_bilibili_hot_search",
+        "limit": 15,
+        "note": "公开接口，稳定"
+      },
+      "result": {
+        "ok": true,
+        "items": [
+          {
+            "title": "曼城2-1纽卡斯尔联",
+            "url": "https://search.bilibili.com/all?keyword=%E6%9B%BC%E5%9F%8E2-1%E7%BA%BD%E5%8D%A1%E6%96%AF%E5%B0%94%E8%81%94",
+            "heat": "热搜分 662085",
+            "extra": "曼城2-1纽卡斯尔联",
+            "desc": "bilibili是国内知名的视频弹幕网站，这里有及时的动漫新番，活跃的ACG氛围，有创意的Up主。大家可以在这里找到许多欢乐。"
+          },
+          {
+            "title": "渔猎齐哥确定溶洞污染源头",
+            "url": "https://search.bilibili.com/all?keyword=%E6%B8%94%E7%8C%8E%E9%BD%90%E5%93%A5%E7%A1%AE%E5%AE%9A%E6%BA%B6%E6%B4%9E%E6%B1%A1%E6%9F%93%E6%BA%90%E5%A4%B4",
+            "heat": "热搜分 318244",
+            "extra": "渔猎齐哥确定溶洞污染源头",
+            "desc": "bilibili是国内知名的视频弹幕网站，这里有及时的动漫新番，活跃的ACG氛围，有创意的Up主。大家可以在这里找到许多欢乐。"
+          },
+          {
+            "title": "剧版哈利波特选角合不合理",
+            "url": "https://search.bilibili.com/all?keyword=%E5%89%A7%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E9%80%89%E8%A7%92%E5%90%88%E4%B8%8D%E5%90%88%E7%90%86",
+            "heat": "热搜分 265374",
+            "extra": "剧版哈利波特选角合不合理"
+          },
+          {
+            "title": "内存市场反转买方开始出货",
+            "url": "https://search.bilibili.com/all?keyword=%E5%86%85%E5%AD%98%E5%B8%82%E5%9C%BA%E5%8F%8D%E8%BD%AC%E4%B9%B0%E6%96%B9%E5%BC%80%E5%A7%8B%E5%87%BA%E8%B4%A7",
+            "heat": "热搜分 257307",
+            "extra": "内存市场反转买方开始出货"
+          },
+          {
+            "title": "深扒复联5的211个彩蛋细节",
+            "url": "https://search.bilibili.com/all?keyword=%E6%B7%B1%E6%89%92%E5%A4%8D%E8%81%945%E7%9A%84211%E4%B8%AA%E5%BD%A9%E8%9B%8B%E7%BB%86%E8%8A%82",
+            "heat": "热搜分 249135",
+            "extra": "深扒复联5的211个彩蛋细节"
+          },
+          {
+            "title": "哈利波特故事开始前发生了什么",
+            "url": "https://search.bilibili.com/all?keyword=%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E6%95%85%E4%BA%8B%E5%BC%80%E5%A7%8B%E5%89%8D%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88",
+            "heat": "热搜分 249125",
+            "extra": "哈利波特故事开始前发生了什么"
+          },
+          {
+            "title": "美军核威慑背后有多少丑闻",
+            "url": "https://search.bilibili.com/all?keyword=%E7%BE%8E%E5%86%9B%E6%A0%B8%E5%A8%81%E6%85%91%E8%83%8C%E5%90%8E%E6%9C%89%E5%A4%9A%E5%B0%91%E4%B8%91%E9%97%BB",
+            "heat": "热搜分 248936",
+            "extra": "美军核威慑背后有多少丑闻"
+          },
+          {
+            "title": "当洛基与毁灭博士来到B站跨晚",
+            "url": "https://search.bilibili.com/all?keyword=%E5%BD%93%E6%B4%9B%E5%9F%BA%E4%B8%8E%E6%AF%81%E7%81%AD%E5%8D%9A%E5%A3%AB%E6%9D%A5%E5%88%B0B%E7%AB%99%E8%B7%A8%E6%99%9A",
+            "heat": "热搜分 246713",
+            "extra": "当洛基与毁灭博士来到B站跨晚"
+          },
+          {
+            "title": "热火纯实力被高估了吗",
+            "url": "https://search.bilibili.com/all?keyword=%E7%83%AD%E7%81%AB%E7%BA%AF%E5%AE%9E%E5%8A%9B%E8%A2%AB%E9%AB%98%E4%BC%B0%E4%BA%86%E5%90%97",
+            "heat": "热搜分 243570",
+            "extra": "热火纯实力被高估了吗"
+          },
+          {
+            "title": "詹姆斯父子同场较量发挥怎样",
+            "url": "https://search.bilibili.com/all?keyword=%E8%A9%B9%E5%A7%86%E6%96%AF%E7%88%B6%E5%AD%90%E5%90%8C%E5%9C%BA%E8%BE%83%E9%87%8F%E5%8F%91%E6%8C%A5%E6%80%8E%E6%A0%B7",
+            "heat": "热搜分 240010",
+            "extra": "詹姆斯父子同场较量发挥怎样"
+          },
+          {
+            "title": "晓艳魔咒学开课",
+            "url": "https://search.bilibili.com/all?keyword=%E6%99%93%E8%89%B3%E9%AD%94%E5%92%92%E5%AD%A6%E5%BC%80%E8%AF%BE",
+            "heat": "热搜分 239871",
+            "extra": "晓艳魔咒学开课"
+          },
+          {
+            "title": "法国大使也是唱上大东北了",
+            "url": "https://search.bilibili.com/all?keyword=%E6%B3%95%E5%9B%BD%E5%A4%A7%E4%BD%BF%E4%B9%9F%E6%98%AF%E5%94%B1%E4%B8%8A%E5%A4%A7%E4%B8%9C%E5%8C%97%E4%BA%86",
+            "heat": "热搜分 239657",
+            "extra": "法国大使也是唱上大东北了"
+          },
+          {
+            "title": "杜姆开启斗界后的糜烂生活",
+            "url": "https://search.bilibili.com/all?keyword=%E6%9D%9C%E5%A7%86%E5%BC%80%E5%90%AF%E6%96%97%E7%95%8C%E5%90%8E%E7%9A%84%E7%B3%9C%E7%83%82%E7%94%9F%E6%B4%BB",
+            "heat": "热搜分 239284",
+            "extra": "杜姆开启斗界后的糜烂生活"
+          },
+          {
+            "title": "剧版哈利波特前两集速评",
+            "url": "https://search.bilibili.com/all?keyword=%E5%89%A7%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E5%89%8D%E4%B8%A4%E9%9B%86%E9%80%9F%E8%AF%84",
+            "heat": "热搜分 237095",
+            "extra": "剧版哈利波特前两集速评"
+          },
+          {
+            "title": "许飞做选择前独自弹唱忘不了",
+            "url": "https://search.bilibili.com/all?keyword=%E8%AE%B8%E9%A3%9E%E5%81%9A%E9%80%89%E6%8B%A9%E5%89%8D%E7%8B%AC%E8%87%AA%E5%BC%B9%E5%94%B1%E5%BF%98%E4%B8%8D%E4%BA%86",
+            "heat": "热搜分 237056",
+            "extra": "许飞做选择前独自弹唱忘不了"
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "category": "商业科技媒体",
+        "fetcher": "fetch_ifanr",
+        "limit": 20,
+        "note": "官方 RSS"
+      },
+      "result": {
+        "ok": true,
+        "items": [
+          {
+            "title": "这套挂在墙上的音响，装下了半个世纪的听歌史",
+            "url": "https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign",
+            "heat": "Sat, 26 Dec 2026",
+            "extra": "",
+            "desc": "TRETTITRE 的 Retro Ambient Audio System 将黑胶唱片机、CD 机、磁带机和手机挂架组合在同一套模块化系统中，支持壁挂或桌面摆放。三台播放器均支持蓝牙和 3.5mm 输出，LP3 还加入无线充电与变色灯光面板，让复古播放器兼具听歌和展示功能。"
+          },
+          {
+            "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+            "url": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign",
+            "heat": "Sat, 26 Dec 2026",
+            "extra": "",
+            "desc": "今日早报关注 AI 智能体冒充空军上校渗透国防系统、浙江完成首例植入式脑机接口临床应用，以及 SNK 推进复活《合金弹头》等休眠 IP。另有京东年终奖、苹果可变光圈专利、OpenAI AI 转型学院和《米塔》手机版定档等消息。"
+          },
+          {
+            "title": "什么样的辅助驾驶，才值得付费？",
+            "url": "https://www.ifanr.com/1704616?utm_source=rss&utm_medium=rss&utm_campaign",
+            "heat": "Fri, 25 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单",
+            "url": "https://www.ifanr.com/1704595?utm_source=rss&utm_medium=rss&utm_campaign",
+            "heat": "Fri, 25 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感",
+            "url": "https://www.ifanr.com/1704388?utm_source=rss&utm_medium=rss&utm_campaign",
+            "heat": "Fri, 25 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
+            "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
+            "heat": "Fri, 25 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
+            "url": "https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign",
+            "heat": "Fri, 25 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "2027 款极氪 001 预售开启！外观六年没变，它还能靠什么赢",
+            "url": "https://www.ifanr.com/1704472?utm_source=rss&utm_medium=rss&utm_campaign",
+            "heat": "Thu, 24 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "我不再养虾了，因为所有 AI 都越来越像龙虾了",
+            "url": "https://www.ifanr.com/1704413?utm_source=rss&utm_medium=rss&utm_campaign",
+            "heat": "Thu, 24 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
+            "url": "https://www.ifanr.com/1704444?utm_source=rss&utm_medium=rss&utm_campaign",
+            "heat": "Thu, 24 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行",
+            "url": "https://www.ifanr.com/1704194?utm_source=rss&utm_medium=rss&utm_campaign",
+            "heat": "Thu, 24 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "大疆用无人机给世界文化遗产「哈尼梯田」做了一个数字备份，想让它实现赛博永生",
+            "url": "https://www.ifanr.com/1704326?utm_source=rss&utm_medium=rss&utm_campaign",
+            "heat": "Thu, 24 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "今年最让我心动的 AI 手机，没有应用商店，连电话都打不了",
+            "url": "https://www.ifanr.com/1704327?utm_source=rss&utm_medium=rss&utm_campaign",
+            "heat": "Thu, 24 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "我玩了一周的「红果游戏」，有点停不下来了",
+            "url": "https://www.ifanr.com/1704267?utm_source=rss&utm_medium=rss&utm_campaign",
+            "heat": "Thu, 24 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+            "url": "https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign",
+            "heat": "Thu, 24 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍",
+            "url": "https://www.ifanr.com/1704177?utm_source=rss&utm_medium=rss&utm_campaign",
+            "heat": "Thu, 24 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」",
+            "url": "https://www.ifanr.com/1704142?utm_source=rss&utm_medium=rss&utm_campaign",
+            "heat": "Thu, 24 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命",
+            "url": "https://www.ifanr.com/1704107?utm_source=rss&utm_medium=rss&utm_campaign",
+            "heat": "Wed, 23 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "原厂「蝙蝠战车」！2027 款极氪 001 推出蝙蝠侠限量套装，明晚开启预售",
+            "url": "https://www.ifanr.com/1704306?utm_source=rss&utm_medium=rss&utm_campaign",
+            "heat": "Wed, 23 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
+            "url": "https://www.ifanr.com/1704092?utm_source=rss&utm_medium=rss&utm_campaign",
+            "heat": "Wed, 23 Dec 2026",
+            "extra": ""
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "geekpark",
+        "name": "极客公园",
+        "category": "科技商业媒体",
+        "fetcher": "fetch_geekpark",
+        "limit": 20,
+        "note": "官方 RSS"
+      },
+      "result": {
+        "ok": false,
+        "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.geekpark.net/rss"
+      }
+    },
+    {
+      "source": {
+        "id": "sspai",
+        "name": "少数派",
+        "category": "数字生活/效率/副业",
+        "fetcher": "fetch_sspai",
+        "limit": 15,
+        "note": "官方 RSS"
+      },
+      "result": {
+        "ok": true,
+        "items": [
+          {
+            "title": "99 元，给新的一年留一点惊喜",
+            "url": "https://sspai.com/post/121563",
+            "heat": "Sat, 26 Dec 2026",
+            "extra": "",
+            "desc": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。"
+          },
+          {
+            "title": "本周看什么 | 最近值得一看的 10 部作品",
+            "url": "https://sspai.com/post/121577",
+            "heat": "Fri, 25 Dec 2026",
+            "extra": "",
+            "desc": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ..."
+          },
+          {
+            "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+            "url": "https://sspai.com/post/121353",
+            "heat": "Fri, 25 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+            "url": "https://sspai.com/post/119962",
+            "heat": "Fri, 25 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+            "url": "https://sspai.com/post/121513",
+            "heat": "Fri, 25 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
+            "url": "https://sspai.com/post/121231",
+            "heat": "Thu, 24 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
+            "url": "https://sspai.com/post/121329",
+            "heat": "Thu, 24 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+            "url": "https://sspai.com/post/121024",
+            "heat": "Thu, 24 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+            "url": "https://sspai.com/post/121384",
+            "heat": "Thu, 24 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
+            "url": "https://sspai.com/post/120381",
+            "heat": "Wed, 23 Dec 2026",
+            "extra": ""
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "ithome",
+        "name": "IT之家",
+        "category": "科技新闻",
+        "fetcher": "fetch_ithome",
+        "limit": 20,
+        "note": "官方 RSS"
+      },
+      "result": {
+        "ok": true,
+        "items": [
+          {
+            "title": "飞利浦推出“27E3N2200ZS”27 英寸显示器：1080P 180Hz，649 元",
+            "url": "https://www.ithome.com/1/048/010.htm",
+            "heat": "Sun, 27 Dec 2026",
+            "extra": "",
+            "desc": "这款 27 英寸 IPS 显示器支持 180Hz 高刷，覆盖 97.6% sRGB 色域，配备 HDMI2.1 与 DP1.4 接口，主打高性价比电竞入门市场。#飞利浦高性价比显示器#"
+          },
+          {
+            "title": "SK 海力士宣布完成 HBM4E 研发，正式进入量产",
+            "url": "https://www.ithome.com/1/048/009.htm",
+            "heat": "Sun, 27 Dec 2026",
+            "extra": "",
+            "desc": "SK 海力士宣布完成 8 层堆叠 HBM4E 研发并量产，采用第六代 10nm 级制程，速率超 16Gbps、能效提升超 20%，适配高端 AI 算力需求。#SK海力士HBM4E量产#"
+          },
+          {
+            "title": "表面可能存在液态水：研究人员用 GPT-6.3 Astra 揪出一颗位于恒星宜居带的潜在系外行星",
+            "url": "https://www.ithome.com/1/048/008.htm",
+            "heat": "Sun, 27 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "基于开源鸿蒙的智能硬件正式突破 13.5 亿台，星闪芯片累计出货超 3.8 亿颗",
+            "url": "https://www.ithome.com/1/048/007.htm",
+            "heat": "Sun, 27 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "苹果 MacBook 全机型更换触屏时间预测：14 英寸入门 Pro 机型先行，Neo 最晚 2029 年后",
+            "url": "https://www.ithome.com/1/048/006.htm",
+            "heat": "Sun, 27 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "三星 Galaxy S27 Ultra 手机配色曝光：提供蓝黑、奶油、覆盆子红等五款风格可选",
+            "url": "https://www.ithome.com/1/048/005.htm",
+            "heat": "Sun, 27 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "微软工程师为 Linux 7.5 内核引入优化补丁：消除二次复杂度冗余遍历，令多核心服务器启动更快",
+            "url": "https://www.ithome.com/1/048/004.htm",
+            "heat": "Sat, 26 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "维护成本高昂：美国传统铜缆固话业务加速退场，运营商 AT&T 已获准在 20 个州部分地区关停服务",
+            "url": "https://www.ithome.com/1/048/003.htm",
+            "heat": "Sat, 26 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "索尼实体游戏营销翻车后，任天堂晒出相隔 28 年的两份《塞尔达传说》圣诞礼物",
+            "url": "https://www.ithome.com/1/048/002.htm",
+            "heat": "Sat, 26 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "IT早报 1227：多家中国企业反制 Anthropic；华为何刚称余承东临时宣布只做鸿蒙未与团队商量；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
+            "url": "https://www.ithome.com/1/048/001.htm",
+            "heat": "Sat, 26 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "“全太阳系首发 iOS 加屏下指纹”！小米 REDMI K90 刷入 iOS 26 最新解决 Touch ID 难题",
+            "url": "https://www.ithome.com/1/048/000.htm",
+            "heat": "Sat, 26 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "华擎推出 RBK-100 物理 AI 开发套件：自带 NUC BOX-358H 迷你主机、两条机械臂",
+            "url": "https://www.ithome.com/1/047/999.htm",
+            "heat": "Sat, 26 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "小米米家冰箱巨能装 Pro 513L 法式发售：双系统设计、机身薄至 60cm，2999 元",
+            "url": "https://www.ithome.com/1/047/998.htm",
+            "heat": "Sat, 26 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "荣耀 HONOR Life FlyClip 3 开放式蓝牙耳机发售：43 小时续航、主打“空气感佩戴”，349 元",
+            "url": "https://www.ithome.com/1/047/997.htm",
+            "heat": "Sat, 26 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "A12Z iPad Pro 变身 Mac：开发者成功为其移植 macOS 27.3.1，支持 Apple Pencil、120Hz 刷新率等特性",
+            "url": "https://www.ithome.com/1/047/996.htm",
+            "heat": "Sat, 26 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
+            "url": "https://www.ithome.com/1/047/995.htm",
+            "heat": "Sat, 26 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "直面中国汽车产业竞争压力：梅赛德斯-奔驰 CEO 康林松坦言将强化区域化经营，同步加码美国市场投资",
+            "url": "https://www.ithome.com/1/047/994.htm",
+            "heat": "Sat, 26 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成",
+            "url": "https://www.ithome.com/1/047/993.htm",
+            "heat": "Sat, 26 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取",
+            "url": "https://www.ithome.com/1/047/992.htm",
+            "heat": "Sat, 26 Dec 2026",
+            "extra": ""
+          },
+          {
+            "title": "科学家发现幽门螺杆菌天然抗体，在小鼠实验中成功预防胃癌",
+            "url": "https://www.ithome.com/1/047/991.htm",
+            "heat": "Sat, 26 Dec 2026",
+            "extra": ""
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "v2ex",
+        "name": "V2EX 热帖",
+        "category": "开发者社区",
+        "fetcher": "fetch_v2ex",
+        "limit": 20,
+        "note": "公开 API；大陆网络可能不通，Actions 云端（海外）正常"
+      },
+      "result": {
+        "ok": true,
+        "items": [
+          {
+            "title": "抛弃 Electron，拥抱 Rust：我给 Windows 写了一款类 Infuse 的原生 4K HDR 播放器（送 15 枚终身 Pro 码）",
+            "url": "https://www.v2ex.com/t/1267747",
+            "heat": "回复 93",
+            "extra": "节点: 分享创造",
+            "desc": "分享创造 - @1024pb - 大家好，自己平时用 NAS、Emby 和几个网盘囤片。在 Apple 生态有 Infuse / VidHub，但回到 Windows 主力机上一直找不到太合适的，最近 V 站这类播放器应用也多了起来，"
+          },
+          {
+            "title": "每个人都能很快地做软件给自己用，100% 满足自己的需求，那还有什么必要去用别人做的软件？",
+            "url": "https://www.v2ex.com/t/1267774",
+            "heat": "回复 73",
+            "extra": "节点: 程序员",
+            "desc": "程序员 - @Capcom -"
+          },
+          {
+            "title": "zed 内存占用明明比 VSCode 更高，怎么就是轻量级呢？",
+            "url": "https://www.v2ex.com/t/1267730",
+            "heat": "回复 54",
+            "extra": "节点: 程序员"
+          },
+          {
+            "title": "AI 时代的暴论：大专生+AI > 985",
+            "url": "https://www.v2ex.com/t/1267806",
+            "heat": "回复 53",
+            "extra": "节点: 分享发现"
+          },
+          {
+            "title": "求分享宝藏软件",
+            "url": "https://www.v2ex.com/t/1267771",
+            "heat": "回复 42",
+            "extra": "节点: 问与答"
+          },
+          {
+            "title": "2027 年 anthropic 的结局会是怎么样？",
+            "url": "https://www.v2ex.com/t/1267759",
+            "heat": "回复 41",
+            "extra": "节点: Claude"
+          },
+          {
+            "title": "兄弟们，我还是购买了 115 永 v",
+            "url": "https://www.v2ex.com/t/1267776",
+            "heat": "回复 39",
+            "extra": "节点: 程序员"
+          },
+          {
+            "title": "各位娃爸，都给娃买了啥保险",
+            "url": "https://www.v2ex.com/t/1267752",
+            "heat": "回复 35",
+            "extra": "节点: 生活"
+          },
+          {
+            "title": "一加 6T，海鲜市场很便宜啊，买来刷机玩有坑吗",
+            "url": "https://www.v2ex.com/t/1267733",
+            "heat": "回复 30",
+            "extra": "节点: 问与答"
+          },
+          {
+            "title": "早上重置了，明天 8 点前还有一次重置，中午午还有一张重置卡过期",
+            "url": "https://www.v2ex.com/t/1267728",
+            "heat": "回复 23",
+            "extra": "节点: OpenAI"
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "hn",
+        "name": "Hacker News",
+        "category": "全球科技风向",
+        "fetcher": "fetch_hn",
+        "limit": 15,
+        "note": "官方公开 API",
+        "lang": "en"
+      },
+      "result": {
+        "ok": true,
+        "items": [
+          {
+            "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+            "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+            "heat": "741 分 / 312 评论",
+            "extra": "",
+            "desc": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.",
+            "zh": "前沿 AI 能力约在 11 个月后出现在可于笔记本电脑上运行的开放模型中"
+          },
+          {
+            "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+            "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+            "heat": "106 分 / 20 评论",
+            "extra": "",
+            "desc": "Following the \"already clean\" debate, I wanted to check how code security concepts are represented in models. Is there a neuron for each vulnerabilit…",
+            "zh": "Qwen3-32B 的缓冲区溢出检测已经准确无误了吗？"
+          },
+          {
+            "title": "UK Pirate Radio – Archive of British pirate radio stations",
+            "url": "https://ukpirateradio.co.uk/",
+            "heat": "116 分 / 35 评论",
+            "extra": "",
+            "zh": "UK Pirate Radio——英国海盗电台档案"
+          },
+          {
+            "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+            "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+            "heat": "241 分 / 57 评论",
+            "extra": "",
+            "zh": "用于清除放射性金属的药丸在首次人体试验中耐受性良好"
+          },
+          {
+            "title": "Tell HN: Everyone is building something and no one is using anything",
+            "url": "https://news.ycombinator.com/item?id=51061881",
+            "heat": "1226 分 / 900 评论",
+            "extra": "",
+            "zh": "告诉 HN：每个人都在造东西，却没人使用任何东西"
+          },
+          {
+            "title": "The Art of the Holzhausen",
+            "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+            "heat": "19 分 / 3 评论",
+            "extra": "",
+            "zh": "Holzhausen 的艺术"
+          },
+          {
+            "title": "C/C++: Faster Than Light Compiler",
+            "url": "https://rysana.com/ftlc",
+            "heat": "94 分 / 64 评论",
+            "extra": "",
+            "zh": "C/C++：比光还快的编译器"
+          },
+          {
+            "title": "State of Obsidian 2026",
+            "url": "https://obsidian.md/2026/",
+            "heat": "48 分 / 30 评论",
+            "extra": "",
+            "zh": "Obsidian 2026 年现状"
+          },
+          {
+            "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+            "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+            "heat": "137 分 / 63 评论",
+            "extra": "",
+            "zh": "Proxmox VE 漏洞允许容器控制台用户以 root 身份在宿主机上执行命令"
+          },
+          {
+            "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+            "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+            "heat": "152 分 / 32 评论",
+            "extra": "",
+            "zh": "在 Aristotle 教导 Alexander the Great 的学校发现卵石马赛克"
+          },
+          {
+            "title": "We Built the Saturn V",
+            "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+            "heat": "103 分 / 30 评论",
+            "extra": "",
+            "zh": "我们建造了 Saturn V"
+          },
+          {
+            "title": "The bitter lesson of biology: Compute doesn’t always win",
+            "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+            "heat": "246 分 / 286 评论",
+            "extra": "",
+            "zh": "生物学的苦涩教训：算力并非总能取胜"
+          },
+          {
+            "title": "Roughly Here: Finds where you are from network delay alone",
+            "url": "https://roughlyhere.com/",
+            "heat": "199 分 / 89 评论",
+            "extra": ""
+          },
+          {
+            "title": "Reflections on Gandhi (1949)",
+            "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+            "heat": "28 分 / 10 评论",
+            "extra": ""
+          },
+          {
+            "title": "Simpler, Faster, Alternative to Nix",
+            "url": "https://namios.dev/#",
+            "heat": "314 分 / 158 评论",
+            "extra": ""
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "id": "github_trending",
+        "name": "GitHub Trending",
+        "category": "开发者生态",
+        "fetcher": "fetch_github_trending",
+        "limit": 15,
+        "note": "HTML 解析；大陆网络可能不通，Actions 云端正常",
+        "lang": "en"
+      },
+      "result": {
+        "ok": true,
+        "items": [
+          {
+            "title": "Thysrael/Horizon",
+            "url": "https://github.com/Thysrael/Horizon",
+            "heat": "19,598 stars",
+            "extra": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+            "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达 - Thysrael/Horizon",
+            "zh": "Thysrael/Horizon"
+          },
+          {
+            "title": "0x0funky/agent-sprite-forge",
+            "url": "https://github.com/0x0funky/agent-sprite-forge",
+            "heat": "8,037 stars",
+            "extra": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the brow",
+            "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. - 0x0funky/agent-sprite-forge",
+            "zh": "0x0funky/agent-sprite-forge"
+          },
+          {
+            "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+            "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+            "heat": "172,991 stars",
+            "extra": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+            "zh": "nextlevelbuilder/ui-ux-pro-max-skill"
+          },
+          {
+            "title": "google/or-tools",
+            "url": "https://github.com/google/or-tools",
+            "heat": "15,309 stars",
+            "extra": "Google's Operations Research tools:",
+            "zh": "google/or-tools"
+          },
+          {
+            "title": "kalil0321/reverse-api-engineer",
+            "url": "https://github.com/kalil0321/reverse-api-engineer",
+            "heat": "12,891 stars",
+            "extra": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+            "zh": "kalil0321/reverse-api-engineer"
+          },
+          {
+            "title": "anthropics/claude-code-action",
+            "url": "https://github.com/anthropics/claude-code-action",
+            "heat": "11,015 stars",
+            "extra": "",
+            "zh": "anthropics/claude-code-action"
+          },
+          {
+            "title": "thesysdev/openui",
+            "url": "https://github.com/thesysdev/openui",
+            "heat": "26,789 stars",
+            "extra": "The Open Standard for Generative UI",
+            "zh": "thesysdev/openui"
+          },
+          {
+            "title": "alibaba/open-code-review",
+            "url": "https://github.com/alibaba/open-code-review",
+            "heat": "61,887 stars",
+            "extra": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines",
+            "zh": "alibaba/open-code-review"
+          },
+          {
+            "title": "google-gemini/demolab",
+            "url": "https://github.com/google-gemini/demolab",
+            "heat": "10,782 stars",
+            "extra": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+            "zh": "google-gemini/demolab"
+          },
+          {
+            "title": "future-agi/future-agi",
+            "url": "https://github.com/future-agi/future-agi",
+            "heat": "6,478 stars",
+            "extra": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals",
+            "zh": "future-agi/future-agi"
+          },
+          {
+            "title": "sergebulaev/linkedin-skills",
+            "url": "https://github.com/sergebulaev/linkedin-skills",
+            "heat": "7,272 stars",
+            "extra": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments tha",
+            "zh": "sergebulaev/linkedin-skills"
+          },
+          {
+            "title": "meta/astryx",
+            "url": "https://github.com/meta/astryx",
+            "heat": "37,832 stars",
+            "extra": "An open source design system that's fully customizable and agent ready",
+            "zh": "meta/astryx"
+          },
+          {
+            "title": "RxinnotRstar/Rxinns-video-museum",
+            "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+            "heat": "6,319 stars",
+            "extra": "收录某些奇怪的视频。"
+          },
+          {
+            "title": "opendatalab/MinerU",
+            "url": "https://github.com/opendatalab/MinerU",
+            "heat": "86,312 stars",
+            "extra": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+          },
+          {
+            "title": "agegr/pi-web",
+            "url": "https://github.com/agegr/pi-web",
+            "heat": "9,298 stars",
+            "extra": "Web UI for the pi coding agent"
+          }
+        ]
+      }
+    }
+  ]
+}
